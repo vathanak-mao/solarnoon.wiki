@@ -11,7 +11,7 @@ Open the `app/build.gralde` file and update it as followings:
 
 1. Open Android Studio and select **Build > Generate Signed Bundle / APK...**
 1. When a dialog opens, follow the instruction to create a keystore if not exists.
-1. When asked to choose a build variant, choose `closedTesting` if the bundle is for Closed Testing (on Google Play)
+1. When asked to choose a build variant, choose `closedTesting` if the bundle is for Internal Testing or Closed Testing (on Google Play)
 1. If successful, the bundle is generated here: `<project-root>/app/release/app-release.aab`
 
 ## Create a Git tag
