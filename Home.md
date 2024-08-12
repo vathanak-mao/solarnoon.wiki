@@ -16,6 +16,11 @@ Open the `app/build.gralde` file and update it as followings:
 
 ## Create a Git tag
 
+## Upload the bundle to Google Play
+
+1. Sign into Google Play
+1. Under the **Release** section on the left, choose **Testing > Internal testing** then click on the **Create new release** button.
+1. Follow the instructions including uploading the generated signed bundle. It may takes several days before the app is approved. However, the app can still be shared to trusted testers in the mean time.
 
 
 
