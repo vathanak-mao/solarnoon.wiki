@@ -9,7 +9,7 @@
 1. windlesswater@gmail.com
 1. thearytep1306@gmail.com | Redmi 8A
 1. kanhasuon0702@gmail.com | Small Phone API 31
-1. kuntheakeo2708@gmail.com
+1. kuntheakeo2708@gmail.com | Pixel 7 API 30
 1. sovannaryheng0101@gmail.com
 
 ## Become a tester
