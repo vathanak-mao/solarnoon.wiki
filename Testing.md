@@ -12,8 +12,8 @@
 1. kuntheakeo2708@gmail.com
 1. sovannaryheng0101@gmail.com
 
-## Instructions
-![](https://drive.google.com/file/d/1GYIbi7yau4x_5LbqRkOYWlp0lzxQYhhd/view?usp=sharing)
+## Become a tester
+![](https://drive.google.com/thumbnail?id=1GYIbi7yau4x_5LbqRkOYWlp0lzxQYhhd&sz=w300)
 
 
 
