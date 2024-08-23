@@ -15,7 +15,7 @@ Open the `app/build.gralde` file and update it as followings:
 1. By default, the bundle is generated here: `<project-root>/app/closedTesting/app-closedTesting.aab`
 
 ## Create a Git tag
-This command will create a local tag named “7_1-0”, which means that the versionCode build variable is set to 7 and the versionName is set to 1.0.
+This command will create a local tag named “7_1-0”, which means that the `versionCode` build variable is set to `7` and the `versionName` is set to `1.0`.
 
 `$ git tag -a “7_1-0” -m “Set versionCode to make a release for Closed testing”`
 
